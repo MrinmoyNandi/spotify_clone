@@ -1,0 +1,5 @@
+node_modules/
+temp/
+.env
+atlas-credentials.env
+.DS_Store
